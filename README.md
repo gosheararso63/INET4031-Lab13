@@ -103,6 +103,19 @@ A successful run of the script confirmed that the containers were working proper
 
 Finally, I verified the application by opening the VM’s IP address in a browser and confirming that the web page loaded successfully.
 
+## Lab 13: Kubernetes and Desired State
+
+For Lab 13, the application from Lab 12 was migrated from Docker Compose to Kubernetes using k3s. Instead of manually managing containers, Kubernetes now manages the application using Deployments, Services, a Secret for credentials, and a PersistentVolumeClaim for database storage.
+
+To deploy the application in Kubernetes, run:
+
+kubectl apply -f k8s/
+
+Once deployed, the application can be accessed at:
+
+http://<VM-IP>:30080
+
+One of the main differences observed in this lab is Kubernetes' ability to maintain the desired state. When the Flask pod was deleted, Kubernetes automatically recreated a new pod through the Deployment and ReplicaSet. This demonstrates self-healing, as the application continued running without manual intervention.
 =======
 # inet4031-testlab12
 INET 4031 Test Lab 12 - Linux lab work and Git version control.
