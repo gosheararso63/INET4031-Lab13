@@ -116,6 +116,7 @@ Once deployed, the application can be accessed at:
 http://<VM-IP>:30080
 
 One of the main differences observed in this lab is Kubernetes' ability to maintain the desired state. When the Flask pod was deleted, Kubernetes automatically recreated a new pod through the Deployment and ReplicaSet. This demonstrates self-healing, as the application continued running without manual intervention.
+
 =======
 # inet4031-testlab12
 INET 4031 Test Lab 12 - Linux lab work and Git version control.
